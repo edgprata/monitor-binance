@@ -3082,6 +3082,16 @@
       "cv": 8.46
     },
     {
+      "ativo": "MOVRUSDT",
+      "data_alerta": "29/11/2026",
+      "operacao": "SHORT",
+      "preco": 0.7888,
+      "volume": 2452297.336935,
+      "var_preco": 11.45,
+      "var_volume": 28.98,
+      "cv": 8.84
+    },
+    {
       "ativo": "MTLUSDT",
       "data_alerta": "29/11/2026",
       "operacao": "SHORT",
@@ -8294,6 +8304,16 @@
         "var_preco": 6.11,
         "var_volume": 7.78,
         "cv": 8.46
+      },
+      {
+        "ativo": "MOVRUSDT",
+        "data_alerta": "29/11/2026",
+        "operacao": "SHORT",
+        "preco": 0.7888,
+        "volume": 2452297.336935,
+        "var_preco": 11.45,
+        "var_volume": 28.98,
+        "cv": 8.84
       },
       {
         "ativo": "MTLUSDT",
