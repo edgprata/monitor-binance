@@ -662,6 +662,26 @@
       "cv": 6.49
     },
     {
+      "ativo": "AVNTUSDT",
+      "data_alerta": "03/12/2026",
+      "operacao": "SHORT",
+      "preco": 0.057,
+      "volume": 3487587.50095,
+      "var_preco": 11.84,
+      "var_volume": 44.08,
+      "cv": 11.02
+    },
+    {
+      "ativo": "AWEUSDT",
+      "data_alerta": "03/12/2026",
+      "operacao": "SHORT",
+      "preco": 0.0442,
+      "volume": 2023997.95764,
+      "var_preco": 17.31,
+      "var_volume": 165.35,
+      "cv": 5.74
+    },
+    {
       "ativo": "AXLUSDT",
       "data_alerta": "03/12/2026",
       "operacao": "SHORT",
@@ -5864,6 +5884,26 @@
         "var_preco": 8.54,
         "var_volume": 136.02,
         "cv": 6.49
+      },
+      {
+        "ativo": "AVNTUSDT",
+        "data_alerta": "03/12/2026",
+        "operacao": "SHORT",
+        "preco": 0.057,
+        "volume": 3487587.50095,
+        "var_preco": 11.84,
+        "var_volume": 44.08,
+        "cv": 11.02
+      },
+      {
+        "ativo": "AWEUSDT",
+        "data_alerta": "03/12/2026",
+        "operacao": "SHORT",
+        "preco": 0.0442,
+        "volume": 2023997.95764,
+        "var_preco": 17.31,
+        "var_volume": 165.35,
+        "cv": 5.74
       },
       {
         "ativo": "AXLUSDT",
