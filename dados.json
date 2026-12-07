@@ -1712,6 +1712,16 @@
       "cv": 22.17
     },
     {
+      "ativo": "ENAUSDT",
+      "data_alerta": "06/12/2026",
+      "operacao": "SHORT",
+      "preco": 0.09172,
+      "volume": 98680172.41071,
+      "var_preco": 10.2,
+      "var_volume": 40.34,
+      "cv": 7.35
+    },
+    {
       "ativo": "ENJUSDT",
       "data_alerta": "06/12/2026",
       "operacao": "SHORT",
@@ -6924,6 +6934,16 @@
         "var_preco": 12.08,
         "var_volume": 82.06,
         "cv": 22.17
+      },
+      {
+        "ativo": "ENAUSDT",
+        "data_alerta": "06/12/2026",
+        "operacao": "SHORT",
+        "preco": 0.09172,
+        "volume": 98680172.41071,
+        "var_preco": 10.2,
+        "var_volume": 40.34,
+        "cv": 7.35
       },
       {
         "ativo": "ENJUSDT",
