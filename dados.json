@@ -2582,6 +2582,16 @@
       "cv": 15.56
     },
     {
+      "ativo": "KAVAUSDT",
+      "data_alerta": "15/12/2026",
+      "operacao": "SHORT",
+      "preco": 0.02276,
+      "volume": 3009588.99646,
+      "var_preco": 7.12,
+      "var_volume": 70.57,
+      "cv": 9.68
+    },
+    {
       "ativo": "KERNELUSDT",
       "data_alerta": "15/12/2026",
       "operacao": "LONG",
@@ -3480,16 +3490,6 @@
       "var_preco": 15.98,
       "var_volume": 63.77,
       "cv": 11.25
-    },
-    {
-      "ativo": "PNUTUSDT",
-      "data_alerta": "15/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.01393,
-      "volume": 20689645.75618,
-      "var_preco": 43.69,
-      "var_volume": 245.92,
-      "cv": 9.7
     },
     {
       "ativo": "POLUSDT",
@@ -5000,6 +5000,16 @@
       "var_preco": 7.34,
       "var_volume": 5.22,
       "cv": 7.4
+    },
+    {
+      "ativo": "ZAMAUSDT",
+      "data_alerta": "15/12/2026",
+      "operacao": "SHORT",
+      "preco": 0.03223,
+      "volume": 8597671.26687,
+      "var_preco": 31.07,
+      "var_volume": 46.92,
+      "cv": 15.99
     },
     {
       "ativo": "ZBTUSDT",
@@ -7766,6 +7776,16 @@
         "cv": 15.56
       },
       {
+        "ativo": "KAVAUSDT",
+        "data_alerta": "15/12/2026",
+        "operacao": "SHORT",
+        "preco": 0.02276,
+        "volume": 3009588.99646,
+        "var_preco": 7.12,
+        "var_volume": 70.57,
+        "cv": 9.68
+      },
+      {
         "ativo": "KERNELUSDT",
         "data_alerta": "15/12/2026",
         "operacao": "LONG",
@@ -8664,16 +8684,6 @@
         "var_preco": 15.98,
         "var_volume": 63.77,
         "cv": 11.25
-      },
-      {
-        "ativo": "PNUTUSDT",
-        "data_alerta": "15/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.01393,
-        "volume": 20689645.75618,
-        "var_preco": 43.69,
-        "var_volume": 245.92,
-        "cv": 9.7
       },
       {
         "ativo": "POLUSDT",
@@ -10184,6 +10194,16 @@
         "var_preco": 7.34,
         "var_volume": 5.22,
         "cv": 7.4
+      },
+      {
+        "ativo": "ZAMAUSDT",
+        "data_alerta": "15/12/2026",
+        "operacao": "SHORT",
+        "preco": 0.03223,
+        "volume": 8597671.26687,
+        "var_preco": 31.07,
+        "var_volume": 46.92,
+        "cv": 15.99
       },
       {
         "ativo": "ZBTUSDT",
