@@ -2402,6 +2402,16 @@
       "cv": 14.13
     },
     {
+      "ativo": "INXUSDT",
+      "data_alerta": "17/12/2026",
+      "operacao": "SHORT",
+      "preco": 0.002981,
+      "volume": 818983.132335,
+      "var_preco": 17.97,
+      "var_volume": 71.28,
+      "cv": 21.36
+    },
+    {
       "ativo": "IOSTUSDT",
       "data_alerta": "17/12/2026",
       "operacao": "SHORT",
@@ -3330,6 +3340,16 @@
       "var_preco": 3.63,
       "var_volume": 60.03,
       "cv": 10.85
+    },
+    {
+      "ativo": "OUSDT",
+      "data_alerta": "17/12/2026",
+      "operacao": "LONG",
+      "preco": 1.1814,
+      "volume": 215010802.9146,
+      "var_preco": 55.63,
+      "var_volume": 161.64,
+      "cv": 24.31
     },
     {
       "ativo": "PARTIUSDT",
@@ -7556,6 +7576,16 @@
         "cv": 14.13
       },
       {
+        "ativo": "INXUSDT",
+        "data_alerta": "17/12/2026",
+        "operacao": "SHORT",
+        "preco": 0.002981,
+        "volume": 818983.132335,
+        "var_preco": 17.97,
+        "var_volume": 71.28,
+        "cv": 21.36
+      },
+      {
         "ativo": "IOSTUSDT",
         "data_alerta": "17/12/2026",
         "operacao": "SHORT",
@@ -8484,6 +8514,16 @@
         "var_preco": 3.63,
         "var_volume": 60.03,
         "cv": 10.85
+      },
+      {
+        "ativo": "OUSDT",
+        "data_alerta": "17/12/2026",
+        "operacao": "LONG",
+        "preco": 1.1814,
+        "volume": 215010802.9146,
+        "var_preco": 55.63,
+        "var_volume": 161.64,
+        "cv": 24.31
       },
       {
         "ativo": "PARTIUSDT",
