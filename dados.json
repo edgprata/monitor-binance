@@ -1102,16 +1102,6 @@
       "cv": 6.26
     },
     {
-      "ativo": "BTWUSDT",
-      "data_alerta": "18/12/2026",
-      "operacao": "LONG",
-      "preco": 3.62,
-      "volume": 99869396.411,
-      "var_preco": 29.99,
-      "var_volume": 63.07,
-      "cv": 34.29
-    },
-    {
       "ativo": "BULLAUSDT",
       "data_alerta": "18/12/2026",
       "operacao": "SHORT",
@@ -3762,6 +3752,16 @@
       "cv": 6.18
     },
     {
+      "ativo": "ROBOUSDT",
+      "data_alerta": "18/12/2026",
+      "operacao": "SHORT",
+      "preco": 0.002454,
+      "volume": 1667434.473674,
+      "var_preco": 4.54,
+      "var_volume": 86.54,
+      "cv": 18.54
+    },
+    {
       "ativo": "RONINUSDT",
       "data_alerta": "18/12/2026",
       "operacao": "SHORT",
@@ -6264,16 +6264,6 @@
         "var_preco": 1.24,
         "var_volume": 64.41,
         "cv": 6.26
-      },
-      {
-        "ativo": "BTWUSDT",
-        "data_alerta": "18/12/2026",
-        "operacao": "LONG",
-        "preco": 3.62,
-        "volume": 99869396.411,
-        "var_preco": 29.99,
-        "var_volume": 63.07,
-        "cv": 34.29
       },
       {
         "ativo": "BULLAUSDT",
@@ -8924,6 +8914,16 @@
         "var_preco": 8.0,
         "var_volume": 40.4,
         "cv": 6.18
+      },
+      {
+        "ativo": "ROBOUSDT",
+        "data_alerta": "18/12/2026",
+        "operacao": "SHORT",
+        "preco": 0.002454,
+        "volume": 1667434.473674,
+        "var_preco": 4.54,
+        "var_volume": 86.54,
+        "cv": 18.54
       },
       {
         "ativo": "RONINUSDT",
