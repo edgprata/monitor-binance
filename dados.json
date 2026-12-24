@@ -2842,16 +2842,6 @@
       "cv": 6.57
     },
     {
-      "ativo": "MANTRAUSDT",
-      "data_alerta": "23/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.001244,
-      "volume": 2522652.450751,
-      "var_preco": 16.62,
-      "var_volume": 80.27,
-      "cv": 14.31
-    },
-    {
       "ativo": "MARSCOINUSDT",
       "data_alerta": "23/12/2026",
       "operacao": "LONG",
@@ -8014,16 +8004,6 @@
         "var_preco": 3.99,
         "var_volume": 40.91,
         "cv": 6.57
-      },
-      {
-        "ativo": "MANTRAUSDT",
-        "data_alerta": "23/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.001244,
-        "volume": 2522652.450751,
-        "var_preco": 16.62,
-        "var_volume": 80.27,
-        "cv": 14.31
       },
       {
         "ativo": "MARSCOINUSDT",
