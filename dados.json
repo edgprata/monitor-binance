@@ -2132,16 +2132,6 @@
       "cv": 3.09
     },
     {
-      "ativo": "GRVTUSDT",
-      "data_alerta": "28/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.1223,
-      "volume": 1444159.6519,
-      "var_preco": 5.05,
-      "var_volume": 66.95,
-      "cv": 4.84
-    },
-    {
       "ativo": "GTCUSDT",
       "data_alerta": "28/12/2026",
       "operacao": "SHORT",
@@ -7304,16 +7294,6 @@
         "var_preco": 5.21,
         "var_volume": 48.57,
         "cv": 3.09
-      },
-      {
-        "ativo": "GRVTUSDT",
-        "data_alerta": "28/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.1223,
-        "volume": 1444159.6519,
-        "var_preco": 5.05,
-        "var_volume": 66.95,
-        "cv": 4.84
       },
       {
         "ativo": "GTCUSDT",
