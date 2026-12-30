@@ -1452,16 +1452,6 @@
       "cv": 3.71
     },
     {
-      "ativo": "CVCUSDT",
-      "data_alerta": "29/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.00907,
-      "volume": 519435.72487,
-      "var_preco": 13.14,
-      "var_volume": 60.26,
-      "cv": 9.0
-    },
-    {
       "ativo": "CVXUSDT",
       "data_alerta": "29/12/2026",
       "operacao": "SHORT",
@@ -1970,16 +1960,6 @@
       "var_preco": 12.98,
       "var_volume": 86.4,
       "cv": 5.91
-    },
-    {
-      "ativo": "FORMUSDT",
-      "data_alerta": "29/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.1125,
-      "volume": 1385344.84555,
-      "var_preco": 9.49,
-      "var_volume": 50.18,
-      "cv": 6.9
     },
     {
       "ativo": "FRAXUSDT",
@@ -3502,34 +3482,24 @@
       "cv": 9.31
     },
     {
-      "ativo": "POWERUSDT",
-      "data_alerta": "29/12/2026",
-      "operacao": "LONG",
-      "preco": 0.12954,
-      "volume": 39541752.8109,
-      "var_preco": 2.42,
-      "var_volume": 64.86,
-      "cv": 12.59
-    },
-    {
-      "ativo": "POWRUSDT",
+      "ativo": "POPCATUSDT",
       "data_alerta": "29/12/2026",
       "operacao": "SHORT",
-      "preco": 0.03864,
-      "volume": 1164438.58007,
-      "var_preco": 3.81,
-      "var_volume": 75.99,
-      "cv": 5.6
+      "preco": 0.02313,
+      "volume": 1848905.30418,
+      "var_preco": 2.39,
+      "var_volume": 75.74,
+      "cv": 4.13
     },
     {
-      "ativo": "PREDICTUSDT",
+      "ativo": "PORTALUSDT",
       "data_alerta": "29/12/2026",
       "operacao": "SHORT",
-      "preco": 0.7173,
-      "volume": 8362981.4159,
-      "var_preco": 3.52,
-      "var_volume": 57.16,
-      "cv": 6.88
+      "preco": 0.01498,
+      "volume": 1380408.639308,
+      "var_preco": 3.93,
+      "var_volume": 87.02,
+      "cv": 10.17
     },
     {
       "ativo": "PRLUSDT",
@@ -3792,16 +3762,6 @@
       "cv": 4.09
     },
     {
-      "ativo": "RUNEUSDT",
-      "data_alerta": "29/12/2026",
-      "operacao": "LONG",
-      "preco": 0.4761,
-      "volume": 3335912.8709,
-      "var_preco": 5.04,
-      "var_volume": 0.06,
-      "cv": 5.14
-    },
-    {
       "ativo": "RVNUSDT",
       "data_alerta": "29/12/2026",
       "operacao": "SHORT",
@@ -3830,16 +3790,6 @@
       "var_preco": 9.9,
       "var_volume": 135.67,
       "cv": 7.85
-    },
-    {
-      "ativo": "SAHARAUSDT",
-      "data_alerta": "29/12/2026",
-      "operacao": "LONG",
-      "preco": 0.003913,
-      "volume": 13500799.043069,
-      "var_preco": 3.68,
-      "var_volume": 36.49,
-      "cv": 5.45
     },
     {
       "ativo": "SANDUSDT",
@@ -6606,16 +6556,6 @@
         "cv": 3.71
       },
       {
-        "ativo": "CVCUSDT",
-        "data_alerta": "29/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.00907,
-        "volume": 519435.72487,
-        "var_preco": 13.14,
-        "var_volume": 60.26,
-        "cv": 9.0
-      },
-      {
         "ativo": "CVXUSDT",
         "data_alerta": "29/12/2026",
         "operacao": "SHORT",
@@ -7124,16 +7064,6 @@
         "var_preco": 12.98,
         "var_volume": 86.4,
         "cv": 5.91
-      },
-      {
-        "ativo": "FORMUSDT",
-        "data_alerta": "29/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.1125,
-        "volume": 1385344.84555,
-        "var_preco": 9.49,
-        "var_volume": 50.18,
-        "cv": 6.9
       },
       {
         "ativo": "FRAXUSDT",
@@ -8656,34 +8586,24 @@
         "cv": 9.31
       },
       {
-        "ativo": "POWERUSDT",
-        "data_alerta": "29/12/2026",
-        "operacao": "LONG",
-        "preco": 0.12954,
-        "volume": 39541752.8109,
-        "var_preco": 2.42,
-        "var_volume": 64.86,
-        "cv": 12.59
-      },
-      {
-        "ativo": "POWRUSDT",
+        "ativo": "POPCATUSDT",
         "data_alerta": "29/12/2026",
         "operacao": "SHORT",
-        "preco": 0.03864,
-        "volume": 1164438.58007,
-        "var_preco": 3.81,
-        "var_volume": 75.99,
-        "cv": 5.6
+        "preco": 0.02313,
+        "volume": 1848905.30418,
+        "var_preco": 2.39,
+        "var_volume": 75.74,
+        "cv": 4.13
       },
       {
-        "ativo": "PREDICTUSDT",
+        "ativo": "PORTALUSDT",
         "data_alerta": "29/12/2026",
         "operacao": "SHORT",
-        "preco": 0.7173,
-        "volume": 8362981.4159,
-        "var_preco": 3.52,
-        "var_volume": 57.16,
-        "cv": 6.88
+        "preco": 0.01498,
+        "volume": 1380408.639308,
+        "var_preco": 3.93,
+        "var_volume": 87.02,
+        "cv": 10.17
       },
       {
         "ativo": "PRLUSDT",
@@ -8946,16 +8866,6 @@
         "cv": 4.09
       },
       {
-        "ativo": "RUNEUSDT",
-        "data_alerta": "29/12/2026",
-        "operacao": "LONG",
-        "preco": 0.4761,
-        "volume": 3335912.8709,
-        "var_preco": 5.04,
-        "var_volume": 0.06,
-        "cv": 5.14
-      },
-      {
         "ativo": "RVNUSDT",
         "data_alerta": "29/12/2026",
         "operacao": "SHORT",
@@ -8984,16 +8894,6 @@
         "var_preco": 9.9,
         "var_volume": 135.67,
         "cv": 7.85
-      },
-      {
-        "ativo": "SAHARAUSDT",
-        "data_alerta": "29/12/2026",
-        "operacao": "LONG",
-        "preco": 0.003913,
-        "volume": 13500799.043069,
-        "var_preco": 3.68,
-        "var_volume": 36.49,
-        "cv": 5.45
       },
       {
         "ativo": "SANDUSDT",
