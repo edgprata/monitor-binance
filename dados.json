@@ -3022,36 +3022,6 @@
       "cv": 11.43
     },
     {
-      "ativo": "MOODENGUSDT",
-      "data_alerta": "30/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.02396,
-      "volume": 1384285.32823,
-      "var_preco": 0.15,
-      "var_volume": 8.61,
-      "cv": 3.88
-    },
-    {
-      "ativo": "MORPHOUSDT",
-      "data_alerta": "30/12/2026",
-      "operacao": "LONG",
-      "preco": 1.5242,
-      "volume": 4593917.73824,
-      "var_preco": 3.76,
-      "var_volume": 42.38,
-      "cv": 9.93
-    },
-    {
-      "ativo": "MOVEUSDT",
-      "data_alerta": "30/12/2026",
-      "operacao": "LONG",
-      "preco": 0.00373,
-      "volume": 4227046.895327,
-      "var_preco": 0.62,
-      "var_volume": 78.43,
-      "cv": 7.21
-    },
-    {
       "ativo": "MTLUSDT",
       "data_alerta": "30/12/2026",
       "operacao": "SHORT",
@@ -8194,36 +8164,6 @@
         "var_preco": 14.69,
         "var_volume": 38.7,
         "cv": 11.43
-      },
-      {
-        "ativo": "MOODENGUSDT",
-        "data_alerta": "30/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.02396,
-        "volume": 1384285.32823,
-        "var_preco": 0.15,
-        "var_volume": 8.61,
-        "cv": 3.88
-      },
-      {
-        "ativo": "MORPHOUSDT",
-        "data_alerta": "30/12/2026",
-        "operacao": "LONG",
-        "preco": 1.5242,
-        "volume": 4593917.73824,
-        "var_preco": 3.76,
-        "var_volume": 42.38,
-        "cv": 9.93
-      },
-      {
-        "ativo": "MOVEUSDT",
-        "data_alerta": "30/12/2026",
-        "operacao": "LONG",
-        "preco": 0.00373,
-        "volume": 4227046.895327,
-        "var_preco": 0.62,
-        "var_volume": 78.43,
-        "cv": 7.21
       },
       {
         "ativo": "MTLUSDT",
