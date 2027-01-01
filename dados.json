@@ -842,16 +842,6 @@
       "cv": 2.0
     },
     {
-      "ativo": "BEAMXUSDT",
-      "data_alerta": "31/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.003235,
-      "volume": 2740694.252646,
-      "var_preco": 7.14,
-      "var_volume": 30.54,
-      "cv": 2.66
-    },
-    {
       "ativo": "BEATUSDT",
       "data_alerta": "31/12/2026",
       "operacao": "LONG",
@@ -2052,36 +2042,6 @@
       "cv": 2.46
     },
     {
-      "ativo": "GMTUSDT",
-      "data_alerta": "31/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.004267,
-      "volume": 1014884.225976,
-      "var_preco": 0.15,
-      "var_volume": 38.07,
-      "cv": 2.34
-    },
-    {
-      "ativo": "GMXUSDT",
-      "data_alerta": "31/12/2026",
-      "operacao": "SHORT",
-      "preco": 6.78,
-      "volume": 959223.06593,
-      "var_preco": 1.09,
-      "var_volume": 18.45,
-      "cv": 3.87
-    },
-    {
-      "ativo": "GOATUSDT",
-      "data_alerta": "31/12/2026",
-      "operacao": "LONG",
-      "preco": 0.01019,
-      "volume": 816454.43864,
-      "var_preco": 5.39,
-      "var_volume": 21.25,
-      "cv": 3.03
-    },
-    {
       "ativo": "GPSUSDT",
       "data_alerta": "31/12/2026",
       "operacao": "SHORT",
@@ -3140,16 +3100,6 @@
       "var_preco": 2.28,
       "var_volume": 44.08,
       "cv": 2.62
-    },
-    {
-      "ativo": "NIGHTUSDT",
-      "data_alerta": "31/12/2026",
-      "operacao": "LONG",
-      "preco": 0.04046,
-      "volume": 9281704.88023,
-      "var_preco": 6.44,
-      "var_volume": 33.52,
-      "cv": 6.98
     },
     {
       "ativo": "NILUSDT",
@@ -4490,16 +4440,6 @@
       "var_preco": 45.8,
       "var_volume": 12184.29,
       "cv": 5.13
-    },
-    {
-      "ativo": "TRUMPUSDT",
-      "data_alerta": "31/12/2026",
-      "operacao": "SHORT",
-      "preco": 0.7343,
-      "volume": 47249004.684964,
-      "var_preco": 2.85,
-      "var_volume": 17.51,
-      "cv": 2.24
     },
     {
       "ativo": "TRUSTUSDT",
@@ -6016,16 +5956,6 @@
         "cv": 2.0
       },
       {
-        "ativo": "BEAMXUSDT",
-        "data_alerta": "31/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.003235,
-        "volume": 2740694.252646,
-        "var_preco": 7.14,
-        "var_volume": 30.54,
-        "cv": 2.66
-      },
-      {
         "ativo": "BEATUSDT",
         "data_alerta": "31/12/2026",
         "operacao": "LONG",
@@ -7226,36 +7156,6 @@
         "cv": 2.46
       },
       {
-        "ativo": "GMTUSDT",
-        "data_alerta": "31/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.004267,
-        "volume": 1014884.225976,
-        "var_preco": 0.15,
-        "var_volume": 38.07,
-        "cv": 2.34
-      },
-      {
-        "ativo": "GMXUSDT",
-        "data_alerta": "31/12/2026",
-        "operacao": "SHORT",
-        "preco": 6.78,
-        "volume": 959223.06593,
-        "var_preco": 1.09,
-        "var_volume": 18.45,
-        "cv": 3.87
-      },
-      {
-        "ativo": "GOATUSDT",
-        "data_alerta": "31/12/2026",
-        "operacao": "LONG",
-        "preco": 0.01019,
-        "volume": 816454.43864,
-        "var_preco": 5.39,
-        "var_volume": 21.25,
-        "cv": 3.03
-      },
-      {
         "ativo": "GPSUSDT",
         "data_alerta": "31/12/2026",
         "operacao": "SHORT",
@@ -8314,16 +8214,6 @@
         "var_preco": 2.28,
         "var_volume": 44.08,
         "cv": 2.62
-      },
-      {
-        "ativo": "NIGHTUSDT",
-        "data_alerta": "31/12/2026",
-        "operacao": "LONG",
-        "preco": 0.04046,
-        "volume": 9281704.88023,
-        "var_preco": 6.44,
-        "var_volume": 33.52,
-        "cv": 6.98
       },
       {
         "ativo": "NILUSDT",
@@ -9664,16 +9554,6 @@
         "var_preco": 45.8,
         "var_volume": 12184.29,
         "cv": 5.13
-      },
-      {
-        "ativo": "TRUMPUSDT",
-        "data_alerta": "31/12/2026",
-        "operacao": "SHORT",
-        "preco": 0.7343,
-        "volume": 47249004.684964,
-        "var_preco": 2.85,
-        "var_volume": 17.51,
-        "cv": 2.24
       },
       {
         "ativo": "TRUSTUSDT",
